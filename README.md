@@ -19,7 +19,7 @@ Me inspiré en una plataforma de cursos modernos para practicar bloques informat
 ---
 
 ## 🌐 Vista previa
-[Ver demo]()
+[Ver demo](https://skilled-landing-html-css.vercel.app/)
 
 ---
 
