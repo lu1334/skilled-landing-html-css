@@ -1,0 +1,40 @@
+@use '../abstracts/abstracts' as *;
+
+.card {
+    @include comodin(column){
+       justify-content: space-evenly; 
+       width: 343px;
+       height: 283px;
+       background: white;
+       padding: 0 15px;
+       border-radius: 10px;
+       position: relative;
+       margin:auto;
+       margin-top: 40px;
+       
+     }
+           
+
+    &__title{
+         font-size:2rem ;
+         font-weight: 700;
+    }
+    &__link{
+        color: red;
+        font-size: 0.8rem;
+    }
+
+    &--orange{
+        @include comodin(naranja_rosa);
+        color:$color_blanco;
+        justify-content: start;
+        padding-top: 30px;
+        height: 300px;
+    }
+}
+
+svg:not(.header__logo){
+    max-width: 100px;
+    position: absolute;
+    top:-25px;
+}

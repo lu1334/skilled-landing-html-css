@@ -1,0 +1,51 @@
+@forward "responsive";
+@forward "reset";
+@forward "typography";
+@use '../abstracts/abstracts' as *;
+
+
+body {
+    font-family:$fuente;
+    background: $color_blanco;
+   
+    
+
+    .container-wrap{
+            width: 90%;
+            height: auto;  
+            margin: auto;
+            background-image: url(/public/img/Group9.png);
+            background-repeat: no-repeat;
+            background-position: center top 300px;
+            background-size: 400px;
+            transition: all ease 2s;
+            @include breakpoint(tablet){
+                background-image: url(/public/img/Group12.png);
+                background-repeat: no-repeat;
+                background-position: top 10px right;
+                background-size: 350px;
+                
+            }
+            @include breakpoint(desktop){
+                background-image: url(/public/img/chica.png);
+                background-repeat: no-repeat;
+                background-position: top right;
+                background-size: 350px;
+            }
+            
+        }
+    
+       a{
+        text-decoration: none;
+       }
+    
+       p{
+        font-size:1rem;
+        color: $color_gris;
+        
+       }
+      
+        
+    }
+            
+                                            

@@ -1,0 +1,57 @@
+@use '../abstracts/abstracts' as *;
+
+
+.container-cards{
+        width: 100%;
+        height: auto;
+        margin-top: 450px;
+    
+    @include breakpoint(tablet){
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        grid-template-areas: 'orangee animattion'
+                             'desing  photography'
+                             'crypto  business';
+        margin-top: 100px;
+        .card{
+            width:340px;
+            height:284px;
+            aspect-ratio: 1/1;       
+        }
+    }
+    @include breakpoint(desktop){
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        grid-template-areas: 'orangee animattion  desing'
+                             'photography crypto  business'; 
+        margin-top: 100px;
+        .card{
+            width:340px;
+            height:284px;
+            aspect-ratio: 1/1;       
+        }     
+    }
+        .card--orange{
+            grid-area: orangee;
+        }
+        .card--desing{
+            grid-area: desing;
+        }
+        .card--photography{
+            grid-area:photography;
+        }
+        .card--crypto{
+            grid-area: crypto;
+        }
+        .card--business{
+            grid-area:business ;
+        }
+        .card--animation{
+            grid-area:animattion ;
+        }
+                
+    }
+
+
+
+  

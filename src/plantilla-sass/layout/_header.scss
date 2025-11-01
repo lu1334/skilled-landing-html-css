@@ -1,0 +1,12 @@
+@use '../abstracts/abstracts' as *;
+
+.header{
+
+    &__menu{
+        @include comodin(row);
+        justify-content: space-between;
+        margin-top: 40px;
+    }
+    
+    }
+          

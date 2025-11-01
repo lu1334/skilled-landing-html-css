@@ -1,0 +1,25 @@
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('/public/font/PlusJakartaSans-Regular.woff2') format('woff2'),
+        url('/public/font/') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('/public/font/otros_bold/PlusJakartaSans-ExtraBold.woff2') format('woff2'),
+        url('/public/font/otros_bold/PlusJakartaSans-ExtraBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('/public/font/otros_bold/PlusJakartaSans-SemiBold.woff2') format('woff2'),
+        url('/public/font/otros_bold/PlusJakartaSans-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}

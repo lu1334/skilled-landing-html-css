@@ -1,0 +1,40 @@
+@use '../abstracts/variables' as *;
+
+@mixin comodin($tipo){
+    @if $tipo==row{
+        display: flex;
+        @content;
+    }
+    @else if $tipo==column{
+        display: flex;
+        flex-direction: column;
+        @content;
+    }
+    @else if $tipo==naranja_rosa{
+        background-image: linear-gradient($color_naranja,$color_rosa);
+        @content;
+    }
+    @else if $tipo==azul_rosa{
+        background-image: linear-gradient($color_azul,$color_rosa);
+       @content;
+    }
+
+}
+/* ---------------------------------------------------- */
+/* ---------------------------------------------------- */
+
+
+@mixin breakpoint($tipo){
+    @if $tipo==tablet{
+        @media(min-width: 768px) and (max-width: 1024px){
+            @content;
+        }
+    }
+    @else if $tipo==desktop{
+        @media(min-width: 1025px) and (max-width: 1440px){
+            @content;
+        }
+    }
+    
+}
+

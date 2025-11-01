@@ -1,0 +1,29 @@
+@use '../abstracts/abstracts' as *;
+
+
+
+.section{
+    max-width: 450px;
+    min-width: 300px;
+    margin-top: 40px;
+     @include comodin(column){
+      justify-content: space-around;
+    }
+    @include breakpoint(tablet){
+        margin-top: 100px;
+        max-width: 300px;
+        min-width: 300px;
+    }
+    @include breakpoint(desktop){
+        margin-top: 90px;
+       
+    }
+
+    &__title{
+        font-size:clamp(2rem,6vw, 3rem);
+        font: weight 500px;
+    }
+   
+}
+
+

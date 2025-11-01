@@ -1,0 +1,56 @@
+@use '../abstracts/abstracts' as *;
+
+.button {
+    @include comodin(row){
+        justify-content: center;
+        align-items: center;
+        border-radius: 20px;
+        padding: 15px 40px;
+        text-decoration: none;
+        color: $color_blanco;
+        
+    }
+
+    &--black{
+        background-color: $color_azul_oscuro;
+        transition:all ease 1s;
+        font-size: 1rem;
+        @include breakpoint(desktop){
+            margin-right: 100px;
+        }
+        &:hover{
+            color: $color_azul_oscuro;
+            background-color: lighten($color_azul_oscuro,60%);
+
+
+        }
+    }
+
+    &--orange{
+        @include comodin(naranja_rosa){
+            transition: all ease 2s;
+            align-self: flex-start;
+            display: inline-block;
+            font-size: 1rem;
+            margin-top: 20px;
+        }
+        &:hover{
+            color: $color_blanco;
+            background-image: radial-gradient($color_azul ,$color_rosa); 
+        }
+
+        
+    }
+
+    &--pink {
+        @include comodin(azul_rosa){
+            transition: all ease 2s;
+            display: inline-block;
+            font-size: 1rem;
+        }
+        &:hover{
+            color: $color_blanco;
+            background-image: radial-gradient(black,orange ); 
+        }
+    }
+}
